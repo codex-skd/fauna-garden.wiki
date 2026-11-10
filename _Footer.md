@@ -1,0 +1,1 @@
+Fauna Garden is a port of [Animal Crops](https://www.curseforge.com/minecraft/mc-mods/animal-crops) by KnightMiner, licensed under the MIT License. It is unofficial and is not affiliated with or endorsed by the original author. Port by Stalking Dragons.
