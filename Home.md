@@ -15,19 +15,19 @@ Seeds can be created for any mob that has a spawn egg and is included in the mod
 
 | Minecraft | Loader | Fauna Garden | Branch |
 |---|---|---|---|
-| 1.20.1 | Forge 47.4.x | 1.0.3 | `minecraft/1.20.1/forge-47.4.23/main` |
-| 1.21.1 | Forge 52.1.x | 1.0.3 | `minecraft/1.21.1/forge-52.1.21/main` |
-| 1.21.1 | NeoForge 21.1.x | 1.0.3 | `minecraft/1.21.1/neoforge-21.1.259/main` |
-| 1.21.1 | Fabric Loader 0.19.5 | 1.0.3 | `minecraft/1.21.1/fabric-0.19.5/main` |
-| 26.1.2 | Forge 64.1.x | 1.0.3 | `minecraft/26.1.2/forge-64.1.4/main` |
-| 26.1.2 | NeoForge 26.1.2.x | 1.0.3 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
-| 26.1.2 | Fabric Loader 0.19.5 | 1.0.3 | `minecraft/26.1.2/fabric-0.19.5/main` |
-| 26.2 | Forge 65.1.x | 1.0.3 | `minecraft/26.2/forge-65.1.4/main` |
-| 26.2 | NeoForge 26.2.x | 1.0.3 | `minecraft/26.2/neoforge-26.2.0.57/main` |
-| 26.2 | Fabric Loader 0.19.5 | 1.0.3 | `minecraft/26.2/fabric-0.19.5/main` |
-| 26.3 | Forge 66.0.x | 1.0.3 | `minecraft/26.3/forge-66.0.11/main` |
-| 26.3 | NeoForge 26.3.x | 1.0.3 | `minecraft/26.3/neoforge-26.3.0.26-beta/main` |
-| 26.3 | Fabric Loader 0.19.5 | 1.0.3 | `minecraft/26.3/fabric-0.19.5/main` |
+| 1.20.1 | Forge 47.4.x | 1.0.4 | `minecraft/1.20.1/forge-47.4.23/main` |
+| 1.21.1 | Forge 52.1.x | 1.0.4 | `minecraft/1.21.1/forge-52.1.21/main` |
+| 1.21.1 | NeoForge 21.1.x | 1.0.4 | `minecraft/1.21.1/neoforge-21.1.259/main` |
+| 1.21.1 | Fabric Loader 0.19.5 | 1.0.4 | `minecraft/1.21.1/fabric-0.19.5/main` |
+| 26.1.2 | Forge 64.1.x | 1.0.4 | `minecraft/26.1.2/forge-64.1.4/main` |
+| 26.1.2 | NeoForge 26.1.2.x | 1.0.4 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
+| 26.1.2 | Fabric Loader 0.19.5 | 1.0.4 | `minecraft/26.1.2/fabric-0.19.5/main` |
+| 26.2 | Forge 65.1.x | 1.0.4 | `minecraft/26.2/forge-65.1.4/main` |
+| 26.2 | NeoForge 26.2.x | 1.0.4 | `minecraft/26.2/neoforge-26.2.0.57/main` |
+| 26.2 | Fabric Loader 0.19.5 | 1.0.4 | `minecraft/26.2/fabric-0.19.5/main` |
+| 26.3 | Forge 66.0.x | 1.0.4 | `minecraft/26.3/forge-66.0.11/main` |
+| 26.3 | NeoForge 26.3.x | 1.0.5 | `minecraft/26.3/neoforge-26.3.0.115/main` |
+| 26.3 | Fabric Loader 0.19.5 | 1.0.4 | `minecraft/26.3/fabric-0.19.5/main` |
 
 Download the file that matches your Minecraft version and loader.
 

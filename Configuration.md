@@ -2,7 +2,7 @@
 
 Where the options live depends on the loader.
 
-- **Forge and NeoForge**: a **server** config. It is stored per world at `serverconfig/fauna_garden-server.toml` inside the world save and synced to connected clients. The file is created with the defaults the first time a world is loaded.
+- **Forge and NeoForge**: a **server** config. It is stored per world at `serverconfig/fauna_garden-server.toml` inside the world save and synced to connected clients. The file is created with the defaults the first time a world is loaded. On **NeoForge 26.3.0.115 and newer** the config is registered as synced and lives at `config/fauna_garden-synced.toml` (it can be overridden per world in `serverconfig/fauna_garden-synced.toml`).
 - **Fabric**: a JSON file at `config/fauna_garden.json`, created with the defaults on first launch. The option names and sections (`general`, `grassDrops`) are the same as below, written as JSON objects.
 
 ## Server config
